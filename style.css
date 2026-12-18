@@ -41,8 +41,16 @@ p {
     font-size: 16px;
 }
 
-p, ol, ul, table {
+p,
+ol,
+ul,
+table {
     color: hsl(30, 10%, 34%);
+}
+
+ol,
+ul {
+    line-height: 1.5;
 }
 
 h1 {
@@ -89,4 +97,37 @@ td {
 .instructions-list li::marker {
     color: hsl(332, 51%, 32%);
     font-weight: bold;
+}
+
+table {
+    width: 100%;
+}
+
+table,
+th,
+td {
+    border-bottom: 1px solid hsl(30, 10%, 34%);
+    border-collapse: collapse;
+}
+
+table tr:last-child th, table tr:last-child td {
+    border: none;
+}
+
+table {
+    border-bottom: none;
+}
+
+table th {
+    color: hsl(30, 10%, 34%);
+    padding-left: 10%;
+    padding-top: 3%;
+    padding-bottom: 3%;
+}
+
+table td {
+    color: hsl(332, 51%, 32%);
+    font-weight: bold;
+    padding-top: 3%;
+    padding-bottom: 3%;
 }
