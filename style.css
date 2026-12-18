@@ -18,13 +18,18 @@ main {
 }
 
 h1,
-h2 {
+h2,
+h3 {
     font-family: "Young Serif", serif;
     font-weight: 400;
     font-style: normal;
+    color: hsl(14, 45%, 36%);
 }
 
-p, table {
+p,
+table,
+ul,
+ol {
     font-family: "Outfit", sans-serif;
     font-optical-sizing: auto;
     font-weight: 400;
@@ -36,14 +41,52 @@ p {
     font-size: 16px;
 }
 
+p, ol, ul, table {
+    color: hsl(30, 10%, 34%);
+}
+
 h1 {
     margin-top: 16px;
+    color: black;
 }
 
 th {
     text-align: left;
+    font-weight: normal;
 }
 
 td {
     padding-left: 16px;
+}
+
+.preparation-block {
+    background-color: hsl(330, 100%, 98%);
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.preparation-block h3 {
+    color: hsl(332, 51%, 32%);
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.preparation-block ul li::marker {
+    color: hsl(332, 51%, 32%);
+}
+
+.preparation-block ul li {
+    padding: 5px 0px;
+    color: hsl(30, 10%, 34%);
+}
+
+.ingredients-list li::marker {
+    color: hsl(332, 51%, 32%);
+}
+
+.instructions-list li::marker {
+    color: hsl(332, 51%, 32%);
+    font-weight: bold;
 }
