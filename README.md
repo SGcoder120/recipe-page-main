@@ -38,6 +38,7 @@ The page includes:
 ### Links
 
 - Solution URL: [GitHub repository](https://github.com/SGcoder120/recipe-page-main)
+- Demo Link: [Demo](https://recipe-page-main-rho-5893.vercel.app)
 
 ## My process
 
@@ -70,7 +71,6 @@ I would like to continue improving my understanding of:
 ## Author
 
 - GitHub: [SGcoder120](https://github.com/SGcoder120)
-- Demo Link: [Demo](https://recipe-page-main-rho-5893.vercel.app)
 
 ## Acknowledgments
 
