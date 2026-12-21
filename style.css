@@ -1,3 +1,13 @@
+:root {
+    --stone100: hsl(30, 54%, 90%);
+    --stone150: hsl(30, 18%, 87%);
+    --stone600: hsl(30, 10%, 34%);
+    --stone900: hsl(24, 5%, 18%);
+    --brown800: hsl(14, 45%, 36%);
+    --rose800: hsl(332, 51%, 32%);
+    --rose50: hsl(330, 100%, 98%);
+}
+
 body {
     background-color: white;
     margin: 0px;
@@ -23,7 +33,7 @@ h3 {
     font-family: "Young Serif", serif;
     font-weight: 400;
     font-style: normal;
-    color: hsl(14, 45%, 36%);
+    color: var(--brown800);
 }
 
 p,
@@ -45,7 +55,7 @@ p,
 ol,
 ul,
 table {
-    color: hsl(30, 10%, 34%);
+    color: var(--stone600);
 }
 
 ol,
@@ -68,13 +78,13 @@ td {
 }
 
 .preparation-block {
-    background-color: hsl(330, 100%, 98%);
+    background-color: var(--rose50);
     padding: 10px 20px;
     border-radius: 20px;
 }
 
 .preparation-block h3 {
-    color: hsl(332, 51%, 32%);
+    color: var(--rose800);
     font-family: "Outfit", sans-serif;
     font-optical-sizing: auto;
     font-weight: bold;
@@ -82,27 +92,27 @@ td {
 }
 
 .preparation-block ul li::marker {
-    color: hsl(332, 51%, 32%);
+    color: var(--rose800);
 }
 
 .preparation-block ul li {
     padding: 5px 0px;
-    color: hsl(30, 10%, 34%);
+    color: var(--stone600);
 }
 
 .ingredients-list li::marker {
-    color: hsl(332, 51%, 32%);
+    color: var(--rose800);
 }
 
 .instructions-list li::marker {
-    color: hsl(332, 51%, 32%);
+    color: var(--rose800);
     font-weight: bold;
 }
 
 table,
 th,
 td {
-    border-bottom: 1px solid hsl(30, 18%, 87%);
+    border-bottom: 1px solid var(--stone150);
     border-collapse: collapse;
 }
 
@@ -118,25 +128,25 @@ table {
 }
 
 table th {
-    color: hsl(30, 10%, 34%);
+    color: var(--stone600);
     padding-left: 10%;
     padding-top: 3%;
     padding-bottom: 3%;
 }
 
 table td {
-    color: hsl(332, 51%, 32%);
+    color: var(--rose800);
     font-weight: bold;
 }
 
 hr {
     margin: 5% 0;
-    border: 1px solid hsl(30, 18%, 87%);
+    border: 1px solid var(--stone150);
 }
 
 @media (min-width: 768px) {
     body {
-        background-color: hsl(30, 54%, 90%);
+        background-color: var(--stone100);
         width: 50%;
         margin: 0 auto;
     }
@@ -159,7 +169,7 @@ hr {
     table,
     th,
     td {
-        border-bottom: 1px solid hsl(30, 18%, 87%);
+        border-bottom: 1px solid var(--stone150);
         border-collapse: collapse;
     }
 
